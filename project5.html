@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Course Registration Form</title>
+    </head>
+    <body>
+
+        <h2>Course Registration Form</h2>
+
+            <fieldset>
+                <legend>Personal Details:</legend>
+
+                <label>First name:</label>
+                <input type="text" placeholder="Ex:Sowmya"><br><br>
+
+                <label>Surname:</label>
+                <input type="text" placeholder="Ex:M"><br><br>
+
+                <label>Mobile Number:</label>
+                <input type="text" placeholder="Ex:1234567890"><br><br>
+
+                <label>Email:</label>
+                <input type="email" placeholder="Ex:sowmya@32.com"><br><br>
+
+                <label>Password:</label>
+                <input type="password" placeholder="min 5 characters"><br><br>
+
+                <label>Confirm Password:</label>
+                <input type="password" placeholder="min 5 characters"><br><br>
+
+                <label>DOB:</label>
+                <input type="date"><br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Custom<br><br>
+
+                <label>Select Country:</label>
+                <select>
+                    <option>INDIA</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                </select><br><br>
+
+                <label>Upload picture:</label>
+                <input type="file"><br><br>
+
+                <input type="reset" value="Reset">
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Course Details:</legend>
+
+                <label>Select Course:</label>
+                <select>
+                    <option>Java Full Stack</option>
+                    <option>Python Full Stack</option>
+                    <option>Web Development</option>
+                </select><br><br>
+
+                <label>Delivery mode:</label>
+                <input type="radio" name="mode"> Online
+                <input type="radio" name="mode"> Offline<br><br>
+
+                <label>Comments</label><br>
+                <textarea rows="5" cols="30"></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="SUBMIT">
+
+        </form>
+
+    </body>
+</html>
